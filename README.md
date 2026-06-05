@@ -37,7 +37,6 @@ ____
 ![License](https://img.shields.io/badge/license-MIT-green)  
 
 /*******************************************************
- * Copyright 2024 Vintets <programmer@vintets.ru> - All Rights Reserved
+ * Copyright 2026 Vintets <programmer@vintets.ru> - All Rights Reserved
  * Written by Vintets <programmer@vintets.ru>, February 2026
- * :copyright: 2026 by Vint
 *******************************************************/  

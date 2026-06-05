@@ -1,17 +1,11 @@
 #!/usr/bin/env python
 
 """
+Add date to name file or folder.
 
 /*******************************************************
  * Copyright 2026 Vintets <programmer@vintets.ru> - All Rights Reserved
- *
- * Unauthorized copying of this file, via any medium is strictly prohibited
- * Proprietary and confidential
  * Written by Vintets <programmer@vintets.ru>, February 2026
- *
- * This file is part of Add_date project.
- * Add_date can not be copied and/or distributed without the express
- * permission of Vintets
 *******************************************************/
 
 # for python 3.12.0 and over
