@@ -46,6 +46,7 @@ def main() -> None:
     cur_name = validate_transferred_argument(arg)
     new_name = add_date_to_file(cur_name)
     cur_name.rename(new_name)
+    logger.info(f'Переименован {new_name}')
 
 
 if __name__ == '__main__':

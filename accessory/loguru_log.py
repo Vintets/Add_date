@@ -8,7 +8,7 @@ except ModuleNotFoundError:
     from pathlib import Path
 
     class FakerConf:
-        PATH_LOGS = Path('logs')
+        PATH_LOGS = Path(__file__).parent.parent / 'logs'
         LOGGER_PREFIX = 'add_date'
         LOGGER_NAME_MODULE = True
     config: FakerConf = FakerConf  # type: ignore [no-redef]

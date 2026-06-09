@@ -52,7 +52,7 @@
         ".pytest_cache/": true,
         "venv/": true,
         "env/": true,
-        "logs/": true,
+        "logs/": false,
         "**/*.ico": true,
         "**/*.bat": true,
         "**/*.exe": true,
