@@ -8,6 +8,7 @@ except ModuleNotFoundError:
     from pathlib import Path
 
     class FakerConf:
+        PATH_LOGS_ERR = Path('.')
         PATH_LOGS = Path(__file__).parent.parent / 'logs'
         LOGGER_PREFIX = 'add_date'
         LOGGER_NAME_MODULE = True
@@ -15,8 +16,8 @@ except ModuleNotFoundError:
 from loguru import logger
 
 
-FILENAME_LOG_MAIN = config.PATH_LOGS / f'{config.LOGGER_PREFIX}_{{time:YYYY-MM-DD}}.log'
-FILENAME_LOG_ERR = config.PATH_LOGS / f'{config.LOGGER_PREFIX}_error_{{time:YYYY-MM-DD}}.log'
+FILENAME_LOG_MAIN = config.PATH_LOGS / f'{config.LOGGER_PREFIX}.log'
+FILENAME_LOG_ERR = config.PATH_LOGS_ERR / f'{config.LOGGER_PREFIX}_error_{{time:YYYY-MM-DD}}.log'
 
 
 # исправление цвета INFO на windows с серой консолью
