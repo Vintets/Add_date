@@ -11,7 +11,7 @@ Add date to name file or folder.
 # for python 3.12.0 and over
 """
 
-__version_info__ = ('1', '0', '1')
+__version_info__ = ('1', '0', '2')
 __version__ = '.'.join(__version_info__)
 __author__ = 'master by Vint'
 __title__ = '--- Add_date ---'

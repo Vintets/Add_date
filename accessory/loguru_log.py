@@ -40,7 +40,7 @@ logger.add(sys.stdout, format=new_format, filter=lambda record: record['level'].
 # добавляем логгеры с дефолтным форматированием для вывода в файлы
 logger.add(FILENAME_LOG_MAIN,
            filter=lambda record: record['level'].no <= 30,
-           rotation='00:00',
+           rotation='1 MB',
            compression='zip',
            delay=True)
 logger.add(FILENAME_LOG_ERR,
